@@ -1,0 +1,153 @@
+{
+  "data": {
+    "finalized_through": "2026-11-27",
+    "operational_through": "2026-12-02",
+    "origin_vintage": "D+1",
+    "provisional_through": "2026-12-02"
+  },
+  "forecasts": [
+    {
+      "horizon": 1,
+      "lower_gwh": 2500.182335864703,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3045.092542564408,
+      "target_date": "2026-12-04",
+      "upper_gwh": 3590.0027492641134,
+      "weekly_naive_gwh": 3427.9763199999998
+    },
+    {
+      "horizon": 2,
+      "lower_gwh": 2269.8618069577833,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 2935.289951676508,
+      "target_date": "2026-12-05",
+      "upper_gwh": 3600.7180963952324,
+      "weekly_naive_gwh": 2750.756024
+    },
+    {
+      "horizon": 3,
+      "lower_gwh": 2161.1418007053253,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 2933.4051678389287,
+      "target_date": "2026-12-06",
+      "upper_gwh": 3705.668534972532,
+      "weekly_naive_gwh": 2806.976874
+    },
+    {
+      "horizon": 4,
+      "lower_gwh": 2205.128875304205,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3068.3475238542533,
+      "target_date": "2026-12-07",
+      "upper_gwh": 3931.5661724043016,
+      "weekly_naive_gwh": 2851.244562
+    },
+    {
+      "horizon": 5,
+      "lower_gwh": 2129.3729679852804,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3076.426163215568,
+      "target_date": "2026-12-08",
+      "upper_gwh": 4023.4793584458557,
+      "weekly_naive_gwh": 2903.366552
+    },
+    {
+      "horizon": 6,
+      "lower_gwh": 2054.136058445818,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3077.265391548731,
+      "target_date": "2026-12-09",
+      "upper_gwh": 4100.394724651644,
+      "weekly_naive_gwh": 3078.675902
+    },
+    {
+      "horizon": 7,
+      "lower_gwh": 1981.3254331953772,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3076.35488627129,
+      "target_date": "2026-12-10",
+      "upper_gwh": 4171.384339347203,
+      "weekly_naive_gwh": 3488.883164
+    },
+    {
+      "horizon": 8,
+      "lower_gwh": 1882.5800572499609,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3044.7927531350924,
+      "target_date": "2026-12-11",
+      "upper_gwh": 4207.005449020224,
+      "weekly_naive_gwh": 3427.9763199999998
+    },
+    {
+      "horizon": 9,
+      "lower_gwh": 1710.3166763389406,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 2936.20014686656,
+      "target_date": "2026-12-12",
+      "upper_gwh": 4162.083617394179,
+      "weekly_naive_gwh": 2750.756024
+    },
+    {
+      "horizon": 10,
+      "lower_gwh": 1647.3126980857396,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 2933.621740618794,
+      "target_date": "2026-12-13",
+      "upper_gwh": 4219.930783151848,
+      "weekly_naive_gwh": 2806.976874
+    },
+    {
+      "horizon": 11,
+      "lower_gwh": 1724.8023089868416,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3068.8812855080114,
+      "target_date": "2026-12-14",
+      "upper_gwh": 4412.960262029181,
+      "weekly_naive_gwh": 2851.244562
+    },
+    {
+      "horizon": 12,
+      "lower_gwh": 1677.2520406710184,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3076.6828979468924,
+      "target_date": "2026-12-15",
+      "upper_gwh": 4476.1137552227665,
+      "weekly_naive_gwh": 2903.366552
+    },
+    {
+      "horizon": 13,
+      "lower_gwh": 1624.9944035284525,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3077.6897319900504,
+      "target_date": "2026-12-16",
+      "upper_gwh": 4530.385060451648,
+      "weekly_naive_gwh": 3078.675902
+    },
+    {
+      "horizon": 14,
+      "lower_gwh": 1572.1989495170521,
+      "persistence_gwh": 3078.675902,
+      "prediction_gwh": 3076.675097338241,
+      "target_date": "2026-12-17",
+      "upper_gwh": 4581.15124515943,
+      "weekly_naive_gwh": 3488.883164
+    }
+  ],
+  "interval": {
+    "level": 0.95,
+    "method": "statsmodels_prediction_interval"
+  },
+  "issue_date": "2026-12-03",
+  "issued_at": "2026-12-03T16:46:13.495154+00:00",
+  "model": {
+    "name": "sarima",
+    "version": "04fa307a5a8188a200f8b06a307f59568db4ec25"
+  },
+  "policy": {
+    "bridge_days": 1,
+    "first_target": "next_gas_day",
+    "horizon_days": 14
+  },
+  "run_id": "20261203T164613Z_sarima_04fa307a",
+  "schema_version": 1
+}
